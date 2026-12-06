@@ -88,6 +88,8 @@ header, main, footer { position: relative; z-index: 1; }
   font-weight: 700;
   color: var(--lantern-bright);
   line-height: 1;
+  font-variant-numeric: lining-nums; /* в Cormorant цифры по умолчанию старостильные и уходят ниже строки */
+  margin: 4px 0 10px;
   text-shadow: 0 0 40px rgba(242, 179, 92, .35);
 }
 .countdown-tail { font-size: 15px; }
