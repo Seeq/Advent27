@@ -110,8 +110,8 @@ header, main, footer { position: relative; z-index: 1; }
 }
 .month-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
 }
 
 /* окошко */
@@ -136,7 +136,7 @@ header, main, footer { position: relative; z-index: 1; }
   justify-content: center;
   font-family: 'Cormorant', serif;
   font-weight: 600;
-  font-size: 30px;
+  font-size: 40px;
   font-variant-numeric: lining-nums;
   z-index: 2;
 }
@@ -150,6 +150,12 @@ header, main, footer { position: relative; z-index: 1; }
   transition: opacity .3s ease;
 }
 .window .thumb.loaded { opacity: .85; }
+/* отдельная обложка (часто вырезка без фона) — вписываем целиком, не обрезаем */
+.window .thumb.cover-art {
+  object-fit: contain;
+  padding: 10px 8px 18px;
+}
+.window .thumb.cover-art.loaded { opacity: 1; }
 
 /* будущее: ставни закрыты */
 .window.locked { opacity: .45; }
@@ -179,8 +185,8 @@ header, main, footer { position: relative; z-index: 1; }
 .window.open.has-thumb .num {
   align-items: flex-end;
   justify-content: flex-end;
-  padding: 0 8px 4px 0;
-  font-size: 20px;
+  padding: 0 10px 6px 0;
+  font-size: 24px;
   text-shadow: 0 1px 6px rgba(0, 0, 0, .8);
 }
 
@@ -203,7 +209,7 @@ header, main, footer { position: relative; z-index: 1; }
   position: absolute;
   top: 6px; left: 7px;
   z-index: 3;
-  font-size: 14px;
+  font-size: 17px;
   filter: drop-shadow(0 1px 3px rgba(0,0,0,.6));
 }
 
@@ -387,8 +393,11 @@ button:focus-visible, .window:focus-visible {
   outline-offset: 2px;
 }
 
+@media (max-width: 640px) {
+  .month-grid { grid-template-columns: repeat(4, 1fr); }
+}
 @media (max-width: 480px) {
   .hero { padding-top: 48px; }
-  .month-grid { grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 9px; }
-  .window .num { font-size: 25px; }
+  .month-grid { gap: 9px; }
+  .window .num { font-size: 28px; }
 }

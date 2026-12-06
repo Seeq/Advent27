@@ -84,13 +84,17 @@
 
   // ——— фото с перебором расширений ———
 
-  function attachPhoto(img, iso, onFound, onMissing) {
+  // перебирает варианты имени по порядку (photos/<дата><суффикс>.<расширение>),
+  // пока картинка не загрузится; onFound получает найденный суффикс
+  function attachPhoto(img, iso, onFound, onMissing, suffixes = [""]) {
+    const candidates = suffixes.flatMap((suffix) =>
+      PHOTO_EXTS.map((ext) => ({ suffix, src: "photos/" + iso + suffix + "." + ext })));
     let i = 0;
     function tryNext() {
-      if (i >= PHOTO_EXTS.length) { onMissing && onMissing(); return; }
+      if (i >= candidates.length) { onMissing && onMissing(); return; }
       img.onerror = () => { i++; tryNext(); };
-      img.onload = () => { onFound && onFound(); };
-      img.src = "photos/" + iso + "." + PHOTO_EXTS[i];
+      img.onload = () => { onFound && onFound(candidates[i].suffix); };
+      img.src = candidates[i].src;
     }
     tryNext();
   }
@@ -157,10 +161,12 @@
         img.className = "thumb";
         img.alt = "";
         img.loading = "lazy";
-        attachPhoto(img, iso, () => {
+        // обложка карточки: photos/<дата>-cover.*, иначе — фото дня
+        attachPhoto(img, iso, (suffix) => {
           img.classList.add("loaded");
+          if (suffix === "-cover") img.classList.add("cover-art");
           btn.classList.add("has-thumb");
-        });
+        }, null, ["-cover", ""]);
         btn.appendChild(img);
         if (day.surprise) {
           const g = document.createElement("span");
