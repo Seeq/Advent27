@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Тридцать два утра</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true" id="sky"></div>
+
+<header class="hero">
+  <p class="hero-eyebrow" id="heroEyebrow"></p>
+  <h1 class="hero-title" id="heroTitle"></h1>
+  <p class="hero-sub" id="heroSub"></p>
+</header>
+
+<main>
+  <section class="countdown hidden" id="countdown" aria-live="polite">
+    <p class="countdown-lead">до первого окошка</p>
+    <p class="countdown-num" id="countdownNum"></p>
+    <p class="countdown-tail" id="countdownTail"></p>
+  </section>
+
+  <section class="calendar" id="calendar"></section>
+
+  <section class="puzzle hidden" id="puzzle">
+    <h2 class="puzzle-title" id="puzzleTitle"></h2>
+    <p class="puzzle-row" id="puzzleRow" aria-live="polite"></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p id="footNote"></p>
+</footer>
+
+<div class="modal-backdrop hidden" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalDate" id="modal">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть">✕</button>
+    <div class="polaroid" id="polaroid">
+      <div class="polaroid-frame">
+        <img id="modalPhoto" alt="Памятное фото">
+        <div class="photo-missing hidden" id="photoMissing">фото этого дня ещё в пути…</div>
+      </div>
+      <p class="polaroid-caption" id="modalCaption"></p>
+    </div>
+    <h3 class="modal-date" id="modalDate"></h3>
+    <p class="modal-note" id="modalNote"></p>
+    <div class="modal-surprise hidden" id="modalSurprise">
+      <span class="surprise-tag">сюрприз</span>
+      <p id="modalSurpriseText"></p>
+    </div>
+    <div class="modal-word hidden" id="modalWord">
+      <p>слово дня в наше послание:</p>
+      <span class="word-chip" id="modalWordText"></span>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

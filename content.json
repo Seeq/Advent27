@@ -1,0 +1,203 @@
+{
+  "eyebrow": "каждое утро в 8:00 — новое окошко",
+  "title": "Тридцать два утра",
+  "subtitle": "Маленький календарь наших больших воспоминаний — с 15 декабря до 15 января.",
+  "puzzleTitle": "Послание собирается по слову в день",
+  "footer": "сделано с любовью · декабрь 2026",
+  "startDate": "2026-12-15",
+  "endDate": "2027-01-15",
+  "days": {
+    "2026-12-15": {
+      "photoYear": 2019,
+      "note": "ПРИМЕР (замени на своё): помнишь это утро? Я тогда ещё не знал, что буду делать тебе календари. Теперь знаю.",
+      "surprise": "ПРИМЕР: загляни в карман моей джинсовки 🎁",
+      "puzzleWord": "Каждое"
+    },
+    "2026-12-16": {
+      "photoYear": 2022,
+      "note": "ПРИМЕР: наш второй день. Записка без сюрприза — так тоже можно.",
+      "surprise": "",
+      "puzzleWord": "утро"
+    },
+    "2026-12-17": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-18": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-19": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-20": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-21": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-22": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-23": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-24": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-25": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-26": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-27": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-28": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-29": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-30": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2026-12-31": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-01": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-02": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-03": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-04": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-05": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-06": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-07": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-08": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-09": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-10": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-11": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-12": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-13": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-14": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    },
+    "2027-01-15": {
+      "photoYear": null,
+      "note": "",
+      "surprise": "",
+      "puzzleWord": ""
+    }
+  }
+}
