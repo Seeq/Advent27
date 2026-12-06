@@ -137,6 +137,7 @@ header, main, footer { position: relative; z-index: 1; }
   font-family: 'Cormorant', serif;
   font-weight: 600;
   font-size: 30px;
+  font-variant-numeric: lining-nums;
   z-index: 2;
 }
 .window .thumb {
